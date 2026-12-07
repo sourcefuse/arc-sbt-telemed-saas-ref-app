@@ -105,5 +105,22 @@
     "nyc": "^15.1.0",
     "source-map-support": "^0.5.21",
     "typescript": "~4.9.5"
+  },
+  "overrides": {
+    "rate-limit-mongo": {
+      "underscore@1": "^1.13.8"
+    },
+    "check-code-coverage": {
+      "lodash@4": "^4.18.1"
+    },
+    "@loopback/boot": {
+      "glob@^10.0.0": "^14.0.0"
+    },
+    "casbin": {
+      "minimatch@^10.0.0": "^11.0.8"
+    },
+    "loopback-datasource-juggler": {
+      "minimatch@^10.0.0": "^11.0.8"
+    }
   }
 }

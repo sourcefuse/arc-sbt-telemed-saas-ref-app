@@ -93,5 +93,10 @@
     "commitizen": {
       "path": "./node_modules/cz-customizable"
     }
+  },
+  "overrides": {
+    "next": {
+      "postcss@8": "^8.5.18"
+    }
   }
 }
