@@ -1,6 +1,6 @@
 /** @type {import('next').NextConfig} */
 
 module.exports = {
-  swcMinify: false,
+  output: 'export',
   trailingSlash: true,
 };
