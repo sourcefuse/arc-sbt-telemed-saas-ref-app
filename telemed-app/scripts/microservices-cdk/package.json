@@ -21,7 +21,6 @@
   },
   "dependencies": {
     "aws-cdk-lib": "2.278.0",
-    "cdk-ecr-deployment": "^3.0.49",
     "constructs": "^10.0.0",
     "source-map-support": "^0.5.21"
   }
